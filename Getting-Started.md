@@ -55,7 +55,7 @@ This guide will help you get up and running with our real-time network monitorin
 ## ⚙️ Essential Configuration
 
 ### Name Assignment:
-- Right-click any IP → "Assign Name"
+- Single left-click any IP → "Assign Name"
 - Enter custom name (e.g., "Google DNS" for 8.8.8.8)
 - Names persist across sessions
 
@@ -72,10 +72,16 @@ This guide will help you get up and running with our real-time network monitorin
 - Tab badges indicate new connection counts
 
 ### Reading Connection Data:
-- **Source IP**: Where connection originates
-- **Destination IP**: Where connection goes  
-- **Protocol**: TCP/UDP and port information
-- **Timestamp**: When connection occurred
+- **#**: Descending row number for the IP packets logged
+- **D&T**: Date & Time in dd/MM/yy format
+- **Origin**: Where connection comes from
+- **Port**: Port from the Source IP
+- **Destination**: Where connection goes to
+- **Port**: Port from the Destination IP
+- **Protocol**: TCP/UDP/ICMP/ARP...
+- **Name**: This column is placed differently per table (set name for IP occurrences by single mouse click)
+- **First IP Range**: Starting IP range to block
+- **Final IP Range**: Last IP range to block
 
 ## 🚨 Common Tasks
 
@@ -102,18 +108,17 @@ This guide will help you get up and running with our real-time network monitorin
 ### Common Issues:
 
 **"No network data showing"**
-- Check if running as Administrator
-- Verify correct network interface selected
-- Ensure Windows Firewall service is running
+- Ensure Npcap is installed & Windows Firewall service is running
 
 **"Blocking not working"**
-- Rules may take a few seconds to apply
-- Check Windows Firewall for Semaphore rules
-- Verify no conflicting third-party firewalls
+- Rules may take several seconds (minutes for larger lists) to apply
+- Check Windows Defender Firewall with ASdvanced Security for Semaphore rules
+- Verify no conflicting third-party software is running
 
 **"Application won't start"**
 - Install Visual C++ Redistributable if needed
-- Ensure Qt6 runtime libraries are present
+- Make sure the program is unblocked by the Explorer
+- Try running as Administrator
 
 ## 📚 Next Steps
 
