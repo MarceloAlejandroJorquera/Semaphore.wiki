@@ -30,7 +30,7 @@ This guide will help you get up and running with this *real-time network monitor
 #### System Tray Controls:
 - **Show/Hide**: Single left-click on the *tray icon*
 - **Open**: Right-click → `Open`
-- **On Top**: Right-click → `On Top`
+- **On Top**: Right-click → `Atop`
 - **Info**: Right-click → `Info`
 - **Exit**: Right-click → `Exit`
 
