@@ -107,6 +107,7 @@ This guide will help you get up and running with this *real-time network monitor
 - Tables show last 10,000 connections
 - Logs persist across restarts
 - While at the top of the tables, packets will arrive in real-time
+- Clicking the table tab will take you to the top of the table
 - Scroll down to monitor without downward interruption (pending rows count will show on tab in real-time)
 - Scroll to top to load all pending rows at once (999 limit to avoid choking system resources)
 - If pending rows are a considerable number, wait a few seconds as they are inserted into the tables
